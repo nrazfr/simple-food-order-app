@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Nasi Lemak MakLong Sg Merab",
+    "image": "https://tse4.mm.bing.net/th?id=OIP.dYb4MVpi8zaFnd7XzdyA7gAAAA&pid=Api&P=0",
+    "hours": {
+      "Sunday": "11:00 AM - 7:00 PM",
+      "Monday": "10:00 AM - 9:00 PM",
+      "Tuesday": "10:00 AM - 10:00 PM",
+      "Wednesday": "10:00 AM - 11:00 PM",
+      "Thursday": "10:00 AM - 10:00 PM",
+      "Friday": "10:00 AM - 11:00 PM",
+      "Saturday": "10:00 AM - 2:00 PM"
+    },
+    "menus": [
+      {
+        "name": "Nasi Lemak Rendang",
+        "price": 10,
+        "url": "https://www.dopenkitchen.com.sg/wp-content/uploads/2020/06/nasilemak.jpg"
+      },
+      {
+        "name": "Nasi Lemak Ayam",
+        "price": 8,
+        "url": "https://d22ir9aoo7cbf6.cloudfront.net/wp-content/uploads/sites/2/2018/05/village-nasi-lemak-bar.png"
+      },
+      {
+        "name": "Kuih Keria",
+        "price": 7,
+        "url": "https://lh3.googleusercontent.com/p/AF1QipNnB4LwNAmhL0wvkcO2Ws4P0qyzUFz-ZjKnL7xy=w768-h768-n-o-v1"
+      }
+    ]
+  },
+  {
+    "name": "Unkle Canai",
+    "image": "https://d1sag4ddilekf6.azureedge.net/compressed/merchants/1-C2VUAXMDCEDZAN/hero/1f22d88f0cd645278089f11d7a637b5d_1634258227713662400.jpeg",
+    "hours": {
+      "Sunday": "11:00 AM - 7:00 PM",
+      "Monday": "10:00 AM - 10:00 PM",
+      "Tuesday": "10:00 AM - 10:00 PM",
+      "Wednesday": "10:00 AM - 8:00 PM",
+      "Thursday": "10:00 AM - 10:00 PM",
+      "Friday": "10:00 AM - 10:00 PM",
+      "Saturday": "9:00 AM - 1:00 PM"
+    },
+    "menus": [
+      {
+        "name": "Roti Kosong",
+        "price": 2.99,
+        "url": "https://www.redchili21.com/wp-content/uploads/2022/06/Roti-canai-2048x1360.jpg"
+      },
+      {
+        "name": "Roti Telur",
+        "price": 3.59,
+        "url": "https://2.bp.blogspot.com/-mu2GM02WSc4/V67CWs4rO5I/AAAAAAAAQIg/e9n1VtvBJl41WZtYshsF4JAjaRvBhhryACLcB/s1600/SSWF-RotiTelur.jpg"
+      }
+    ]
+  },
+  {
+    "name": "McDonald's",
+    "image": "https://www.mcdonalds.com/content/dam/usa/nfl/assets/nav/arches-logo_108x108.jpg",
+    "hours": {
+      "Sunday": "11:00 AM - 7:00 PM",
+      "Monday": "10:00 AM - 10:00 PM",
+      "Tuesday": "10:00 AM - 10:00 PM",
+      "Wednesday": "10:00 AM - 8:00 PM",
+      "Thursday": "10:00 AM - 10:00 PM",
+      "Friday": "10:00 AM - 10:00 PM",
+      "Saturday": "9:00 AM - 2:00 PM"
+    },
+    "menus": [
+      {
+        "name": "Chocolate Shake",
+        "price": 4.95,
+        "url": "https://www.mcdonalds.com/is/image/content/dam/usa/nfl/nutrition/items/hero/desktop/t-mcdonalds-Chocolate-McCafe-Shake-Medium.jpg?$Product_Desktop$"
+      },
+      {
+        "name": "Strawberry Shake",
+        "price": 3.59,
+        "url": "https://www.mcdonalds.com/is/image/content/dam/usa/nfl/nutrition/items/hero/desktop/t-mcdonalds-Strawberry-McCafe-Shake-Medium.jpg?$Product_Desktop$"
+      },
+      {
+        "name": "Filet-O-Fish",
+        "price": 5.49,
+        "url": "https://www.mcdonalds.com/is/image/content/dam/usa/nfl/nutrition/items/hero/desktop/t-mcdonalds-Filet-O-Fish.png?$Product_Desktop$"
+      },
+      {
+        "name": "McNuggets",
+        "price": 3.99,
+        "url": "https://www.mcdonalds.com/is/image/content/dam/usa/nfl/nutrition/items/hero/desktop/t-mcdonalds-Chicken-McNuggets-4pc.jpg?$Product_Desktop$"
+      },
+      {
+        "name": "Combo Meal",
+        "price": 8.29,
+        "url": "https://www.mcdonalds.com/is/image/content/dam/usa/nfl/assets/meal/desktop/h-mcdonalds-Big-Mac-Extra-Value-Meals.jpg?$Product_Desktop$"
+      },
+      {
+        "name": "McMuffin Meal",
+        "price": 6.99,
+        "url": "https://www.mcdonalds.com/is/image/content/dam/usa/nfl/assets/meal/desktop/h-mcdonalds-Egg-McMuffin-Extra-Value-Meals.jpg?$Product_Desktop$"
+      }
+    ]
+  }
+]

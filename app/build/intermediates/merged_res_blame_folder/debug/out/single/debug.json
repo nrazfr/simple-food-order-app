@@ -1,0 +1,182 @@
+[
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-mdpi_bfast_round.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-mdpi/bfast_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable_ic_add_circle.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/drawable/ic_add_circle.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxhdpi_bfast_round.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xxhdpi/bfast_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_activity_order_succeess.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/activity_order_succeess.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_place_order_recycler_row.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/place_order_recycler_row.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xhdpi_bfast.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xhdpi/bfast.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_activity_main.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-anydpi-v26_bfast.xml.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-anydpi-v26/bfast.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxhdpi_bfast.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xxhdpi/bfast.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxxhdpi_bfast_foreground.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xxxhdpi/bfast_foreground.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_menu_recycler_row.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/menu_recycler_row.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable_button_bg.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/drawable/button_bg.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxhdpi_bfast_foreground.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xxhdpi/bfast_foreground.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxxhdpi_bfast_round.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xxxhdpi/bfast_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-hdpi_bfast_foreground.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-hdpi/bfast_foreground.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/raw_restaurant.json.flat",
+        "source": "com.android.foodorderapp-main-18:/raw/restaurant.json"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable-v24_ic_launcher_foreground.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/drawable-v24/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable_bfast_background.xml.flat",
+        "source": "com.android.foodorderapp-debug-17:/drawable/bfast_background.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xhdpi_bfast_round.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xhdpi/bfast_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxxhdpi_bfast.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xxxhdpi/bfast.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_activity_splash.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable_ic_remove_circle.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/drawable/ic_remove_circle.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_activity_place_your_order.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/activity_place_your_order.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xhdpi_bfast_foreground.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-xhdpi/bfast_foreground.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-mdpi_bfast_foreground.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-mdpi/bfast_foreground.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-anydpi-v26_bfast_round.xml.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-anydpi-v26/bfast_round.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_recycler_row.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/recycler_row.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-hdpi_bfast_round.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-hdpi/bfast_round.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/layout_activity_restaurant_menu.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/layout/activity_restaurant_menu.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-hdpi_bfast.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-hdpi/bfast.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-mdpi_bfast.png.flat",
+        "source": "com.android.foodorderapp-debug-17:/mipmap-mdpi/bfast.png"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/drawable_ic_fsplash.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/drawable/ic_fsplash.xml"
+    },
+    {
+        "merged": "com.android.foodorderapp-merged_res-16:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.android.foodorderapp-main-18:/mipmap-anydpi-v26/ic_launcher.xml"
+    }
+]
